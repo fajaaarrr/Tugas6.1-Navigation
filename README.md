@@ -45,3 +45,5 @@ Menampilkan Bottom Navigation Bar dengan 3 halaman:
 - **Home** — Halaman utama dengan teks "Go to Home page"
 - **Email** — Halaman email
 - **Profile** — Halaman profil
+<img width="393" height="860" alt="Screenshot 2026-04-18 134116" src="https://github.com/user-attachments/assets/36977460-9c80-4926-a46d-f37ec15fc969" />
+<img width="396" height="860" alt="Screenshot 2026-04-18 134604" src="https://github.com/user-attachments/assets/8ecb4df1-be75-4c13-a7c5-9ea198946a5d" />
